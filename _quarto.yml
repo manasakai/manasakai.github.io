@@ -11,12 +11,20 @@ website:
   navbar:
     title: "Mana Sakai"
     tools:
+      - icon: linkedin
+        text: LinkedIn
+        href: https://www.linkedin.com/in/mana-sakai
       - icon: twitter-x
         text: X
         href: https://x.com/_iammana
       - icon: github
         text: GitHub
         href: https://github.com/manasakai
+    right:
+      - text: ORCID
+        href: https://orcid.org/0009-0002-6875-0089
+      - text: OpenReview
+        href: https://openreview.net/profile?id=%7EMana_Sakai1
     left:
       - text: "Home"
         href: /index.html

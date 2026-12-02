@@ -21,6 +21,9 @@ mana.sakai.77 [at] gmail.com
 <i class="bi bi-twitter-x" style="color: var(--icon-color); font-size: 1.2em; vertical-align: middle;"></i>
 [@_iammana](https://x.com/_iammana){target="_blank"}
 
+<i class="bi bi-linkedin" style="color: var(--icon-color); font-size: 1.2em; vertical-align: middle;" aria-hidden="true"></i>
+[LinkedIn](https://www.linkedin.com/in/mana-sakai){target="_blank"}
+
 
 ### 研究関心
 
