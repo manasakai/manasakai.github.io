@@ -81,7 +81,28 @@ lang: en
     </small>
 
 
-### Preprint
+### Preprints
+
+- Thomas Anato$^*$, **Mana Sakai**$^*$, and Masaaki Imaizumi. (2026). Softmax Transformers Adaptively Learn Heterogeneous Functions in In-Context Nonparametric Regression. [*arXiv:2612.17155*](https://arxiv.org/abs/2612.17155){target="_blank"}.
+    <br>
+    <small>
+        <span style="color: var(--text-sub-color)">
+            $^*$Co-first authors
+            <br>
+            **TL;DR:** We prove that Softmax Transformers learn spatially heterogeneous functions in in-context nonparametric regression and attain the minimax rate up to a logarithmic factor.
+        </span>
+        <details>
+            <summary>
+                <span style="color: var(--text-sub-color)">
+                    **Abstract**
+                </span>
+            </summary>
+            <span style="color: var(--text-sub-color)">
+                We investigate the generalization performance of Transformers in an in-context nonparametric regression setting. While Transformers have been shown to learn general classes of smooth functions in-context, it remains unclear whether Transformers can learn functions whose smoothness varies across the input domain. In this study, <u>**we show that softmax Transformers can adapt to spatially heterogeneous smoothness in in-context nonparametric regression over Besov classes,**</u> including those with a small integrability index.
+                Specifically, we prove that <u>**Transformers can achieve a minimax optimal rate up to a logarithmic factor by adapting to local variations in smoothness across the input domain.**</u> A key aspect of our proof is that softmax attention enables Transformers to approximate a multiscale estimation procedure that selects among bandwidths of a fixed-order kernel.
+            </span>
+        </details>
+    </small>
 
 - **Mana Sakai** and Masaaki Imaizumi. (2026). Fast Learning Rate Transfer in Shallow Linear Networks at Growing Training Horizons. [*arXiv:2609.35029*](https://arxiv.org/abs/2609.35029){target="_blank"}.
     <br>
@@ -107,7 +128,10 @@ lang: en
 
 
 ### International Presentations
+- **Mana Sakai** and Masaaki Imaizumi. Fast Learning Rate Transfer in Shallow Linear Networks at Growing Training Horizons. Workshop on Functional Inference and Machine Intelligence (FIMI Down Under 2026), Adelaide, Australia, December 13--14, 2026.
+- **Mana Sakai** and Masaaki Imaizumi. Spectrum-Adaptive Generalization Bounds for Trained Deep Transformers. The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026), Sydney, Australia, December 6--12, 2026.
 - **Mana Sakai**, Ryo Karakida, and Masaaki Imaizumi. Infinite-Width Limit of a Single Attention Layer: Analysis via Tensor Programs. Korean Statistical Society (KSS) Summer Conference 2026, Gyeongju, South Korea, July 2--4, 2026.
+- **Mana Sakai**, Ryo Karakida, and Masaaki Imaizumi. Infinite-Width Limit of a Single Attention Layer: Analysis via Tensor Programs. Workshop on Functional Inference and Machine Intelligence (FIMI 2026), Tokyo, Japan, March 2--5, 2026.
 - **Mana Sakai**, Ryo Karakida, and Masaaki Imaizumi. Infinite-Width Limit of a Single Attention Layer: Analysis via Tensor Programs. The Thirty-Ninth Annual Conference on Neural Information Processing Systems (NeurIPS 2025), San Diego, USA, December 2--7, 2025.
 - **Mana Sakai**, Takeru Matsuda, and Tatsuya Kubokawa. Priors for second-order unbiased Bayes estimators. Objective Bayes Methodology Conference 2025, Athens, Greece, June 8--12, 2025.
 
