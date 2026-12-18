@@ -6,10 +6,35 @@ lang: en
 
 ### Publications
 
+- **Mana Sakai** and Masaaki Imaizumi. (2027). Fast Learning Rate Transfer in Shallow Linear Networks at Growing Training Horizons. In *International Conference on Learning Representations (**ICLR**)*, to appear.
+<br>
+[[arXiv](https://arxiv.org/abs/2609.35029){target="_blank"}]
+    <br>
+    <small>
+        <span style="color: var(--text-sub-color)">
+            **TL;DR:** We prove fast learning rate transfer in shallow linear networks when model width and training horizon grow jointly
+        </span>
+        <details>
+            <summary>
+                <span style="color: var(--text-sub-color)">
+                    **Abstract**
+                </span>
+            </summary>
+            <span style="color: var(--text-sub-color)">
+                Hyperparameter transfer across model width can substantially reduce the cost of tuning large neural networks, but its behavior when the training horizon grows with width is not fully understood. Building on the framework of fast hyperparameter transfer (Ghosh et al., 2026), which formalizes when transfer is effective, we investigate conditions that ensure fast transfer in the growing-horizon regime. Specifically, <u>**we study learning-rate transfer in a shallow linear network with a single trainable hidden matrix, trained by full-batch gradient descent.**</u> Under additional spectral assumptions, our main results are threefold. (i) We prove fast learning-rate transfer as $n,T\to\infty$ whenever $T=o(\sqrt{n})$. (ii) We characterize the transfer rates through the finite-width perturbation scale, the first-order sensitivities of the loss and its learning-rate derivative to finite-width perturbations, and the local loss curvature. (iii) We derive limiting distributions for the optimal learning rate and optimized loss, governed by fluctuations associated with the extreme eigenvalues of the data Gram matrix. These results clarify how spectral structure and local loss sensitivities govern learning-rate transfer at growing horizons.
+            </span>
+
+            <span style="color: var(--text-sub-color)">
+                [1] Ghosh, N., D. Wu, and A. Bietti (2026). Understanding the mechanisms of fast hyperparameter transfer. In *International Conference on Learning Representations*, Volume 2026, pp.65022–65063.
+            </span>
+        </details>
+    </small>
+
 - **Mana Sakai** and Masaaki Imaizumi. (2026). Spectrum-Adaptive Generalization Bounds for Trained Deep Transformers. In *Advances in Neural Information Processing Systems (**NeurIPS**)*, to appear.
 <br>
 [[arXiv](https://arxiv.org/abs/2605.07297){target="_blank"},
-[Code](https://github.com/manasakai/spectrum-adaptive-transformers){target="_blank"}]
+[Code](https://github.com/manasakai/spectrum-adaptive-transformers){target="_blank"},
+[Poster](/files/Poster_SpectrumAdaptiveGeneralizationBoundsForTrainedDeepTransformers.pdf){target="_blank"}]
     <br>
     <small>
         <span style="color: var(--text-sub-color)">
@@ -81,7 +106,7 @@ lang: en
     </small>
 
 
-### Preprints
+### Preprint
 
 - Thomas Anato$^*$, **Mana Sakai**$^*$, and Masaaki Imaizumi. (2026). Softmax Transformers Adaptively Learn Heterogeneous Functions in In-Context Nonparametric Regression. [*arXiv:2612.17155*](https://arxiv.org/abs/2612.17155){target="_blank"}.
     <br>
@@ -100,28 +125,6 @@ lang: en
             <span style="color: var(--text-sub-color)">
                 We investigate the generalization performance of Transformers in an in-context nonparametric regression setting. While Transformers have been shown to learn general classes of smooth functions in-context, it remains unclear whether Transformers can learn functions whose smoothness varies across the input domain. In this study, <u>**we show that softmax Transformers can adapt to spatially heterogeneous smoothness in in-context nonparametric regression over Besov classes,**</u> including those with a small integrability index.
                 Specifically, we prove that <u>**Transformers can achieve a minimax optimal rate up to a logarithmic factor by adapting to local variations in smoothness across the input domain.**</u> A key aspect of our proof is that softmax attention enables Transformers to approximate a multiscale estimation procedure that selects among bandwidths of a fixed-order kernel.
-            </span>
-        </details>
-    </small>
-
-- **Mana Sakai** and Masaaki Imaizumi. (2026). Fast Learning Rate Transfer in Shallow Linear Networks at Growing Training Horizons. [*arXiv:2609.35029*](https://arxiv.org/abs/2609.35029){target="_blank"}.
-    <br>
-    <small>
-        <span style="color: var(--text-sub-color)">
-            **TL;DR:** We prove fast learning rate transfer in a shallow linear network when model width and training horizon grow jointly
-        </span>
-        <details>
-            <summary>
-                <span style="color: var(--text-sub-color)">
-                    **Abstract**
-                </span>
-            </summary>
-            <span style="color: var(--text-sub-color)">
-                Hyperparameter transfer across model width can substantially reduce the cost of tuning large neural networks, but its behavior when the training horizon grows with width is not fully understood. Building on the framework of fast hyperparameter transfer (Ghosh et al., 2026), which formalizes when transfer is effective, we investigate conditions that ensure fast transfer in the growing-horizon regime. Specifically, <u>**we study learning-rate transfer in a shallow linear network with a single trainable hidden matrix, trained by full-batch gradient descent.**</u> Under additional spectral assumptions, our main results are threefold. (i) We prove fast learning-rate transfer as $n,T\to\infty$ whenever $T=o(\sqrt{n})$. (ii) We characterize the transfer rates through the finite-width perturbation scale, the first-order sensitivities of the loss and its learning-rate derivative to finite-width perturbations, and the local loss curvature. (iii) We derive limiting distributions for the optimal learning rate and optimized loss, governed by fluctuations associated with the extreme eigenvalues of the data Gram matrix. These results clarify how spectral structure and local loss sensitivities govern learning-rate transfer at growing horizons.
-            </span>
-
-            <span style="color: var(--text-sub-color)">
-                [1] Ghosh, N., D. Wu, and A. Bietti (2026). Understanding the mechanisms of fast hyperparameter transfer. In *International Conference on Learning Representations*, Volume 2026, pp.65022–65063.
             </span>
         </details>
     </small>
